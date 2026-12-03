@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 LABEL org.opencontainers.image.source="https://github.com/balakrishnagatla/llm-cost-guard-platform" \
       org.opencontainers.image.description="LLM Cost Guard: LLM cost gateway with routing, caching, budgets and tracing" \
